@@ -6,6 +6,7 @@ Sublime Text 2 plugin for iApps Template development
 Supports different syntaxes for editing the implementation, presentation and macro sections separately.
 
 ## Syntaxes ##
+Official documentation for F5's iApps framework [can be found on devcentral](https://devcentral.f5.com/wiki/iApp.HomePage.ashx) this wiki will primarily cover specifics about syntax which are either missing or confusing in the actual documentation. Beyond that only a cursory overview of the iApps framework will be provided.
 
 [Implementation](/omadawn/sublime-f5-iapp/wiki/Implementation-Syntax)
 
