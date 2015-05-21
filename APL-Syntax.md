@@ -1,0 +1,1 @@
+Some notes on APL Syntax
