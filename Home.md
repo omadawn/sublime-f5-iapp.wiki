@@ -14,6 +14,15 @@ Official documentation for F5's iApps framework [can be found on devcentral](htt
 
 [Macro](/omadawn/sublime-f5-iapp/wiki/Macro-Syntax)
 
+## Completion ##
+Snippets have been created for the implementation and presentation syntaxes. 
+
+For example if you start to type 'choice' a completion suggestion
+```choice                                  choice...```
+will pop up. 
+
+Hit enter to accept it and then modify or delete the default values.
+
 ## Installation ##
 
 Open up a command line in the Packages/ folder of your Sublime user folder and grab a copy of the code:
