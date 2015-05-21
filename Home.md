@@ -7,11 +7,11 @@ Supports different syntaxes for editing the implementation, presentation and mac
 
 ## Syntaxes ##
 
-Implementation
+[Implementation](/omadawn/sublime-f5-iapp/wiki/Implementation-Syntax)
 
 [Presentation (APL)](/omadawn/sublime-f5-iapp/wiki/APL-Syntax)
 
-Macro
+[Macro](/omadawn/sublime-f5-iapp/wiki/Macro-Syntax)
 
 ## Installation ##
 
