@@ -1,8 +1,17 @@
 # F5 iApp plugin for Sublime Text 2 #
 
 ## About ##
-Sublime Text 2 plugin for iApp syntax highlighting
+Sublime Text 2 plugin for iApps Template development
 
+Supports different syntaxes for editing the implementation, presentation and macro sections separately.
+
+## Syntaxes ##
+
+Implementation
+
+Presentation
+
+Macro
 
 ## Installation ##
 
@@ -30,8 +39,8 @@ Not all keywords included
 Pretty much all keywords accounted for (except for the mysterious 'group.')
 Rather odd choices made in which tags are assigned to certain things. I.E. parameters like default are classified as a control keyword (if,while,switch and the like are traditionally control keywords.) where they should be a parameter or variable or something else but I don't know how to modify the color coding rules yet.
 
+### Macro Syntax ###
+Only a cursory effort has been made for Macro syntax so far. Basically it's the F5 'tmsh scripting' syntax definition cloned from TCL and slightly updated.
 
-Welcome to the sublime-f5-iapp wiki!
-   # All real APL keywords
-    #(string|password|choice|editchoice|multichoice|table|row|message|section|optional|text|include|define)
-    # And sometimes Y... I mean... and sometimes group (only within the context of define)
+### HTML Help ###
+HTML help syntax is not included. Not sure if there's a good reason to ever include it. It is a subset of HTML.
